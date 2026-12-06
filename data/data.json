@@ -27,7 +27,7 @@
     
     ["2027-05-20", "Visakha Bucha", "วันวิสาขบูชา"],
     ["2027-07-18", "Asalha Bucha", "วันอาสาฬหบูชา"],
-    ["2027-07-19", "Buddhist Lent", "วันเข้าพรรษา"],
+    ["2027-07-19", "Buddhist Lent / Asalha Bucha (Day off)", "วันเข้าพรรษาและชดเชยวันอาสาฬหบูชา"],
     ["2027-10-25", "Chulalongkorn Day (Day off)", "ชดเชยวันปิยมหาราช"],
     ["2027-12-06", "Father's Day (Day off)", "ชดเชยวันพ่อแห่งชาติ"],
 
@@ -218,7 +218,35 @@
         ["2026-07-24", "Apply to register (3)", "แสดงความจำนง (3)"],
         ["2026-07-31", "Notice of registration (3)", "ทราบผลแสดงความจำนง (3)"],
         
-        [["2026-09-30", "2026-10-02"], "Commencement Ceremony", "พิธีพระราชทานปริญญาบัตร"]
+        [["2026-09-30", "2026-10-02"], "Commencement Ceremony", "พิธีพระราชทานปริญญาบัตร"],
+
+        ["2026-08-14", "Last day of adding courses", "เพิ่มวิชาวันสุดท้าย"],
+        ["2026-09-11", "Last day of removing courses", "ลดวิชาวันสุดท้าย"],
+        ["2026-10-23", "Last day of withdrawing", "ถอนวันสุดท้าย"],
+        ["2026-10-25", "Last day of applying for graduation", "ขอจบการศึกษาวันสุดท้าย"],
+        ["2026-12-23", "Notice of grades", "ทราบผลการศึกษา"],
+
+        ["2026-10-26", "Apply to register (1)", "แสดงความจำนง (1)"],
+        ["2026-11-23", "Notice of registration (1)", "ทราบผลแสดงความจำนง (1)"],
+        ["2026-12-14", "Apply to register (2)", "แสดงความจำนง (2)"],
+        ["2026-12-24", "Notice of registration (2)", "ทราบผลแสดงความจำนง (2)"],
+        ["2026-12-24", "Apply to register (3)", "แสดงความจำนง (3)"],
+        ["2026-12-29", "Notice of registration (3)", "ทราบผลแสดงความจำนง (3)"],
+
+        ["2027-01-15", "Last day of adding courses", "เพิ่มวิชาวันสุดท้าย"],
+        ["2027-02-12", "Last day of removing courses", "ลดวิชาวันสุดท้าย"],
+        ["2027-03-26", "Last day of withdrawing", "ถอนวันสุดท้าย"],
+        ["2027-03-28", "Last day of applying for graduation", "ขอจบการศึกษาวันสุดท้าย"],
+        ["2027-05-31", "Notice of grades", "ทราบผลการศึกษา"],
+
+        ["2027-05-10", "Apply to register", "แสดงความจำนง"],
+        ["2027-05-24", "Notice of registration", "ทราบผลแสดงความจำนง"],
+
+        ["2027-06-04", "Last day of adding courses", "เพิ่มวิชาวันสุดท้าย"],
+        ["2027-06-11", "Last day of removing courses", "ลดวิชาวันสุดท้าย"],
+        ["2027-06-25", "Last day of withdrawing", "ถอนวันสุดท้าย"],
+        ["2027-06-27", "Last day of applying for graduation", "ขอจบการศึกษาวันสุดท้าย"],
+        ["2027-07-26", "Notice of grades", "ทราบผลการศึกษา"]
       ]
     }
   ],
